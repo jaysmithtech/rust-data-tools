@@ -1,0 +1,16 @@
+[package]
+name = "rust-tools"
+description = "A growing collection of data manipulation CLI tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rust-tools"
+path = "src/main.rs"
+
+[dependencies]
+rtools-core.workspace = true
+rtools-sql-dag.workspace = true
+rtools-csv.workspace = true
+clap.workspace = true

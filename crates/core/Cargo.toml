@@ -1,0 +1,8 @@
+[package]
+name = "rtools-core"
+description = "Shared types and utilities for the rust-tools workspace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

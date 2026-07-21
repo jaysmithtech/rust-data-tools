@@ -1,0 +1,10 @@
+[package]
+name = "rtools-csv"
+description = "CSV profiling and stats: schema inference, null counts, cardinality, numeric summaries"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rtools-core.workspace = true
+csv.workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "rtools-sql-dag"
+description = "Parse SQL files and build a table dependency DAG"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rtools-core.workspace = true
+sqlparser.workspace = true
+walkdir.workspace = true
